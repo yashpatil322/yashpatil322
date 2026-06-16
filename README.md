@@ -1,6 +1,6 @@
 <div align="center">
   <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=700&size=32&pause=1000&color=00D2FF&center=true&vCenter=true&width=600&lines=Hi+there!+👋+I'm+a+Developer;Building+AI+%26+FinTech+Solutions;Python+Specialist+🐍;Hackathon+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Full-Stack+Developer+🚀;AI+and+FinTech+Innovator;Expert+Python+Developer;Serial+Hackathon+Winner" alt="Typing SVG" />
 </p>
 </div>
 
