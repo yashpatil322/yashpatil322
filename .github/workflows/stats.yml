@@ -1,0 +1,48 @@
+name: Update Baymax stats
+
+on:
+  schedule:
+    - cron: "30 1 * * *"        # daily, 01:30 UTC (07:00 IST)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate-stats.py"
+      - "scripts/lab.py"
+      - "data/projects.json"
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Generate dashboard and mission cards from live GitHub data
+        env:
+          # The built-in token is enough for public data. Optionally add a repository secret named
+          # PROFILE_STATS_TOKEN (classic PAT, scope: read:user) to also count private contributions.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/generate-stats.py --user "${{ github.repository_owner }}"
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated
+          if git diff --cached --quiet; then echo "Stats unchanged"; exit 0; fi
+          git commit -m "chore(assets): refresh Baymax stats"
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push
