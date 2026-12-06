@@ -1,0 +1,76 @@
+{
+  "login": "yashpatil322",
+  "scanned": "2026-12-06 09:11 UTC",
+  "contributions": 734,
+  "commits": 130,
+  "pull_requests": 1,
+  "stars": 18,
+  "followers": 12,
+  "public_repos": 11,
+  "streak_current": 2,
+  "streak_longest": 7,
+  "last30": [
+    0,
+    0,
+    8,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    3,
+    8,
+    0
+  ],
+  "languages": [
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "pct": 47.0
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "pct": 20.5
+    },
+    {
+      "name": "Jupyter Notebook",
+      "color": "#DA5B0B",
+      "pct": 10.7
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "pct": 6.4
+    },
+    {
+      "name": "PHP",
+      "color": "#4F5D95",
+      "pct": 5.3
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "pct": 4.8
+    }
+  ]
+}
